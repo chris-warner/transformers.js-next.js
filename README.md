@@ -1,8 +1,12 @@
+
+
 # Transformers.js + Next.js (Client-Side LLM Playground)
 
 **Next.js • Hugging Face Transformers.js • Web Workers**
 
 This project is a fully client-side Next.js playground for running lightweight LLMs directly in the browser using [Hugging Face's Transformers.js](https://huggingface.co/docs/transformers.js/). It demonstrates how to integrate LLM inference and embeddings without server dependencies, making it ideal for privacy-focused or offline-compatible AI applications.
+
+To get started, run `npm install` and then `npm run dev`.
 
 ---
 
@@ -35,4 +39,3 @@ This project is a fully client-side Next.js playground for running lightweight L
 ---
 
 This project serves as a foundation for building private, client-side AI tools with modern web technology.
-
